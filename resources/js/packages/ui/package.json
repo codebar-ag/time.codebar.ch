@@ -48,7 +48,7 @@
     "author": "solidtime",
     "license": "AGPL-3.0",
     "devDependencies": {
-        "vite-plugin-dts": "^4.0.3"
+        "vite-plugin-dts": "^5.0.1"
     },
     "peerDependencies": {
         "@floating-ui/vue": "^1.1.4",
